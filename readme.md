@@ -1,6 +1,6 @@
 # SOC Automation Lab
 
-This repository contains three small but realistic SOC automation tools used to detect brute force attacks, enrich indicators of compromise, and deduplicate noisy SIEM alerts.
+This repository contains three small SOC automation tools used to detect brute force attacks, enrich indicators of compromise, and deduplicate noisy SIEM alerts.
 
 These scripts demonstrate:
 • log parsing at scale  
