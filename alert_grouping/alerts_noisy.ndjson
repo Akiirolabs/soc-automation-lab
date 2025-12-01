@@ -1,0 +1,9 @@
+{"alert_id": "1", "src_ip": "10.0.0.5", "dest_ip": "10.0.0.10", "rule_name": "Suspicious RDP", "severity": "high",    "timestamp": "2025-11-25T10:00:00Z"}
+{"alert_id": "2", "src_ip": "10.0.0.5", "dest_ip": "10.0.0.10", "rule_name": "Suspicious RDP", "severity": "medium",  "timestamp": "2025-11-25T10:02:00Z"}
+{"alert_id": "3", "src_ip": "10.0.0.5", "dest_ip": "10.0.0.10", "rule_name": "Suspicious RDP", "severity": "critical","timestamp": "2025-11-25T10:04:00Z"}
+{"alert_id": "4", "src_ip": "10.0.0.5", "dest_ip": "10.0.0.10", "rule_name": "Suspicious RDP", "severity": "high",    "timestamp": "2025-11-25T10:06:00Z"}
+
+{"alert_id": "5", "src_ip": "10.0.0.8", "dest_ip": "10.0.0.20", "rule_name": "DNS Tunneling",  "severity": "medium",  "timestamp": "2025-11-25T10:10:00Z"}
+{"alert_id": "6", "src_ip": "10.0.0.8", "dest_ip": "10.0.0.20", "rule_name": "DNS Tunneling",  "severity": "medium",  "timestamp": "2025-11-25T10:11:00Z"}
+{"alert_id": "7", "src_ip": "10.0.0.8", "dest_ip": "10.0.0.20", "rule_name": "DNS Tunneling",  "severity": "high",    "timestamp": "2025-11-25T10:12:00Z"}
+

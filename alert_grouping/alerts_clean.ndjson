@@ -1,0 +1,4 @@
+{"alert_id": "1", "src_ip": "10.0.0.5", "dest_ip": "10.0.0.10", "rule_name": "Suspicious RDP", "severity": "high", "timestamp": "2025-11-25T10:00:00Z"}
+{"alert_id": "2", "src_ip": "10.0.0.6", "dest_ip": "10.0.0.11", "rule_name": "DNS Tunneling",  "severity": "medium", "timestamp": "2025-11-25T10:05:00Z"}
+{"alert_id": "3", "src_ip": "10.0.0.7", "dest_ip": "10.0.0.12", "rule_name": "Malicious URL",   "severity": "high", "timestamp": "2025-11-25T10:10:00Z"}
+
